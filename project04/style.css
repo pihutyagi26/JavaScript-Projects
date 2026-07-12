@@ -1,0 +1,226 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#1e3c72,#2a5298,#6dd5ed);
+    overflow:hidden;
+}
+
+body::before{
+    content:"";
+    position:absolute;
+    width:300px;
+    height:300px;
+    background:rgba(255,255,255,.15);
+    border-radius:50%;
+    top:-80px;
+    left:-80px;
+}
+
+body::after{
+    content:"";
+    position:absolute;
+    width:250px;
+    height:250px;
+    background:rgba(255,255,255,.12);
+    border-radius:50%;
+    bottom:-70px;
+    right:-70px;
+}
+
+#wrapper{
+    position:relative;
+    z-index:1;
+    width:480px;
+    padding:40px 35px;
+    background:rgba(255,255,255,0.12);
+    backdrop-filter:blur(18px);
+    border:1px solid rgba(255,255,255,.25);
+    border-radius:25px;
+    text-align:center;
+    color:#fff;
+    box-shadow:0 15px 40px rgba(0,0,0,.35);
+    animation:fadeIn .8s ease;
+}
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(25px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+h1{
+    font-size:2rem;
+    margin-bottom:20px;
+    letter-spacing:1px;
+    text-shadow:2px 2px 10px rgba(0,0,0,.4);
+}
+
+p{
+    margin:10px 0;
+    font-size:15px;
+    line-height:1.6;
+}
+
+#guess{
+    display:block;
+    margin:30px 0 18px;
+    font-size:1.4rem;
+    font-weight:600;
+}
+
+#guessField{
+    width:85%;
+    padding:15px;
+    border:none;
+    border-radius:50px;
+    outline:none;
+    text-align:center;
+    font-size:20px;
+    background:rgba(255,255,255,.9);
+    color:#333;
+    transition:.3s;
+}
+
+#guessField:focus{
+    transform:scale(1.04);
+    box-shadow:0 0 20px rgba(255,255,255,.5);
+}
+
+#subt{
+    margin-top:25px;
+    width:220px;
+    padding:14px;
+    border:none;
+    border-radius:50px;
+    background:linear-gradient(135deg,#ff512f,#dd2476);
+    color:#fff;
+    font-size:17px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.35s;
+    box-shadow:0 8px 20px rgba(0,0,0,.3);
+}
+
+#subt:hover{
+    transform:translateY(-4px) scale(1.05);
+    box-shadow:0 12px 25px rgba(0,0,0,.45);
+}
+
+#subt:active{
+    transform:scale(.96);
+}
+
+.resultParas{
+    margin-top:35px;
+    padding:20px;
+    background:rgba(255,255,255,.1);
+    border-radius:18px;
+}
+
+.resultParas p{
+    margin:15px 0;
+    font-size:16px;
+}
+
+.guesses{
+    color:#ffe600;
+    font-weight:700;
+    letter-spacing:1px;
+}
+
+.LastResult{
+    display:inline-block;
+    background:#ff4d4d;
+    color:#fff;
+    padding:6px 12px;
+    border-radius:20px;
+    font-weight:bold;
+}
+
+.lowOrHi{
+    margin-top:20px;
+    font-size:20px;
+    font-weight:600;
+    color:#fff;
+}
+
+.button{
+    margin-top:25px;
+}
+
+#newGame{
+    display:inline-block;
+    padding:14px 30px;
+    border-radius:50px;
+    background:linear-gradient(135deg,#00c853,#64dd17);
+    color:#fff;
+    cursor:pointer;
+    transition:.3s;
+    box-shadow:0 8px 20px rgba(0,0,0,.25);
+}
+
+#newGame:hover{
+    transform:translateY(-3px);
+    box-shadow:0 12px 25px rgba(0,0,0,.4);
+}
+
+@media(max-width:550px){
+
+    #wrapper{
+        width:90%;
+        padding:30px 20px;
+    }
+
+    h1{
+        font-size:1.7rem;
+    }
+
+    #guessField{
+        width:100%;
+    }
+
+    #subt{
+        width:100%;
+    }
+}
+#reset{
+    margin-top:15px;
+    width:220px;
+    padding:14px;
+    border:none;
+    border-radius:50px;
+    background:linear-gradient(135deg,#ff9800,#ff5722);
+    color:#fff;
+    font-size:17px;
+    font-weight:600;
+    cursor:pointer;
+    transition:all .3s ease;
+    box-shadow:0 8px 20px rgba(0,0,0,.3);
+}
+
+#reset:hover{
+    transform:translateY(-4px);
+    background:linear-gradient(135deg,#ffa726,#f4511e);
+    box-shadow:0 12px 25px rgba(0,0,0,.4);
+}
+
+#reset:active{
+    transform:scale(.96);
+}
